@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Compose Link Tutorial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            background: white;
+        }
+        h1 {
+            color: #4285f4;
+            text-align: center;
+            border-bottom: 3px solid #4285f4;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1a73e8;
+            margin-top: 30px;
+        }
+        .code-box {
+            background: #f8f9fa;
+            border: 1px solid #dadce0;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+        .example {
+            background: #e8f0fe;
+            border-left: 4px solid #4285f4;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .step {
+            background: #f1f8e9;
+            border: 1px solid #c8e6c9;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #dadce0;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+        }
+        .tip {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        @media print {
+            body { margin: 0; padding: 15px; font-size: 12px; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Gmail Compose Link Tutorial</h1>
+    
+    
+    <h2>What is a Gmail Compose Link?</h2>
+    <p>A Gmail compose link is a special web address that automatically opens Gmail in your browser with a new email ready to write. Instead of going to Gmail and clicking "Compose," the link does it for you!</p>
+    
+    <h2>Basic Gmail Compose Link</h2>
+    <p>Here's the simplest example:</p>
+    
+    <div class="code-box">
+&lt;p&gt;&lt;a href="https://mail.google.com/mail/?view=cm&amp;to=john@example.com" target="_blank"&gt;Compose email to John&lt;/a&gt;&lt;/p&gt;
+    </div>
+    
+    <div class="example">
+        <strong>Try it:</strong>
+        <p><a href="https://mail.google.com/mail/?view=cm&to=john@example.com" target="_blank">Compose email to John</a></p>
+    </div>
+    
+    <h2>Breaking Down the Code</h2>
+    
+    <div class="step">
+        <h3>Step 1: The HTML Link Tag</h3>
+        <p><code>&lt;a href="..."&gt;Link Text&lt;/a&gt;</code></p>
+        <p>This creates a clickable link on your webpage.</p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 2: The Gmail URL</h3>
+        <p><code>https://mail.google.com/mail/?view=cm</code></p>
+        <p><strong>view=cm</strong> tells Gmail to open in "compose mode"</p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 3: The Recipient</h3>
+        <p><code>&amp;to=john@example.com</code></p>
+        <p>This fills in the "To" field with John's email address</p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 4: Open in New Tab</h3>
+        <p><code>target="_blank"</code></p>
+        <p>This opens Gmail in a new browser tab so you don't lose your current page</p>
+    </div>
+    
+    <h2>Gmail URL Parameters</h2>
+    <p>You can add more information to your Gmail compose link:</p>
+    
+    <table>
+        <tr>
+            <th>Parameter</th>
+            <th>What it does</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td><code>view=cm</code></td>
+            <td>Opens compose mode (required)</td>
+            <td><code>view=cm</code></td>
+        </tr>
+        <tr>
+            <td><code>to=</code></td>
+            <td>Who receives the email</td>
+            <td><code>to=teacher@school.edu</code></td>
+        </tr>
+        <tr>
+            <td><code>su=</code></td>
+            <td>Email subject line</td>
+            <td><code>su=Homework Question</code></td>
+        </tr>
+        <tr>
+            <td><code>body=</code></td>
+            <td>Pre-written message</td>
+            <td><code>body=Hi, I have a question...</code></td>
+        </tr>
+    </table>
+    
+    <h2>More Examples</h2>
+    
+    <h3>Example 1: Email with Subject</h3>
+    <div class="code-box">
+&lt;a href="https://mail.google.com/mail/?view=cm&amp;to=teacher@school.edu&amp;su=Homework Question" target="_blank"&gt;
+    Email Teacher
+&lt;/a&gt;
+    </div>
+    
+    <div class="example">
+        <p><a href="https://mail.google.com/mail/?view=cm&to=teacher@school.edu&su=Homework Question" target="_blank">Email Teacher</a></p>
+    </div>
+    
+    <h3>Example 2: Email with Subject and Message</h3>
+    <div class="code-box">
+&lt;a href="https://mail.google.com/mail/?view=cm&amp;to=friend@gmail.com&amp;su=Study Group&amp;body=Hi! Want to study together for the math test?" target="_blank"&gt;
+    Invite to Study Group
+&lt;/a&gt;
+    </div>
+    
+    <div class="example">
+        <p><a href="https://mail.google.com/mail/?view=cm&to=friend@gmail.com&su=Study Group&body=Hi! Want to study together for the math test?" target="_blank">Invite to Study Group</a></p>
+    </div>
+    
+    <h2>Important Rules</h2>
+    
+    <div class="tip">
+        <h3>🔗 URL Structure</h3>
+        <ul>
+            <li>Always start with <code>https://mail.google.com/mail/?view=cm</code></li>
+            <li>Add parameters with <code>&amp;</code> between them</li>
+            <li>No spaces in the URL - use <code>%20</code> instead</li>
+        </ul>
+    </div>
+    
+    <div class="tip">
+        <h3>📝 HTML Rules</h3>
+        <ul>
+            <li>Use <code>&amp;</code> instead of <code>&</code> in HTML</li>
+            <li>Always include <code>target="_blank"</code></li>
+            <li>Put the link text between <code>&lt;a&gt;</code> and <code>&lt;/a&gt;</code></li>
+        </ul>
+    </div>
+    
+    <h2>What Happens When Someone Clicks?</h2>
+    
+    <div class="step">
+        <p><strong>1.</strong> Their web browser opens Gmail.com</p>
+        <p><strong>2.</strong> Gmail opens a new email compose window</p>
+        <p><strong>3.</strong> The "To" field is automatically filled in</p>
+        <p><strong>4.</strong> Subject and message (if you included them) are pre-filled</p>
+        <p><strong>5.</strong> They can review and send the email</p>
+    </div>
+    
+    <h2>Practice Exercise</h2>
+    
+    <div class="example">
+        <h3>Try creating this link:</h3>
+        <p><strong>Goal:</strong> Create a link that opens Gmail to email your principal at principal@school.edu with the subject "Permission Request"</p>
+        
+        <p><strong>Answer:</strong></p>
+        <div class="code-box">
+&lt;a href="https://mail.google.com/mail/?view=cm&amp;to=principal@school.edu&amp;su=Permission Request" target="_blank"&gt;
+    Email Principal
+&lt;/a&gt;
+        </div>
+        
+        <p><strong>Test it:</strong></p>
+        <p><a href="https://mail.google.com/mail/?view=cm&to=principal@school.edu&su=Permission Request" target="_blank">Email Principal</a></p>
+    </div>
+    
+    <div class="tip">
+        <h3>💡 Quick Tip</h3>
+        <p>You must be logged into Gmail for these links to work. If you're not logged in, Gmail will ask you to sign in first.</p>
+    </div>
+    
+    <p style="text-align: center; margin-top: 50px; color: #666; font-size: 14px;">
+        <strong>Tutorial Complete!</strong><br>
+        Now you know how to create Gmail compose links for your web projects.
+    </p>
+</body>
+</html>
